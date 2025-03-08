@@ -10,10 +10,10 @@
     <img src="https://voyager.postman.com/infographics/producer-consumer-api-lifecycle-postman.png" usemap="#apimap" alt="API Lifecycle">
 
     <map name="apimap">
-        <area shape="rect" coords="34,44,270,350" alt="Section 1" href="https://example.com/section1">
-        <area shape="rect" coords="290,172,333,250" alt="Section 2" href="https://example.com/section2">
-        <area shape="circle" coords="337,300,44" alt="Section 3" href="https://example.com/section3">
-        <area shape="poly" coords="337,300,44,300,44,44" alt="Section 4" href="https://example.com/section4">
+  <area alt="" title="" href="" coords="214,460,273,525" shape="rect">
+  <area alt="" title="" href="" coords="315,400,382,462" shape="rect">
+  <area alt="" title="" href="" coords="97,433,163,500" shape="rect">
+  <area alt="" title="" href="" coords="31,335,105,399" shape="rect">
     </map>
 </body>
 </html>
