@@ -6,10 +6,15 @@
     </a>
 </div>
 
-[[https://github.com/JosephARice/one-page/blob/main/Chunks.png|alt=toothless]]
+![[https://github.com/JosephARice/one-page/blob/main/Chunks.png|alt=toothless]](https://google.com)
 
 <a href="https://www.example.com">
         <img src="https://via.placeholder.com/150" alt="Clickable Image">
     </a>
 
-https://github.com/JosephARice/one-page/blob/main/Chunks.png
+Markdown syntax for images (external/internal):
+
+![test](https://github.com/favicon.ico)
+HTML code for sizing images (internal/external):
+
+<img src="https://github.com/favicon.ico" width="48">
