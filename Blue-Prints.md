@@ -6,8 +6,10 @@
     </a>
 </div>
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/JosephARice/one-page/blob/main/Chunks.png|alt=toothless]]
 
 <a href="https://www.example.com">
         <img src="https://via.placeholder.com/150" alt="Clickable Image">
     </a>
+
+https://github.com/JosephARice/one-page/blob/main/Chunks.png
