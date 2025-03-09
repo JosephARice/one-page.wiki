@@ -3,17 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Map Example</title>
+    <title>Image Map</title>
+    <style>
+        .map-outline {
+            position: absolute;
+            border: 2px solid lightgrey; /* Light grey border */
+            pointer-events: none;
+            /* Removed background-color property */
+        }
+        .map-container {
+            position: relative;
+            display: inline-block;
+        }
+    </style>
 </head>
 <body>
-    <h1>API Lifecycle Image Map</h1>
-    <img src="https://voyager.postman.com/infographics/producer-consumer-api-lifecycle-postman.png" usemap="#apimap" alt="API Lifecycle">
+    <h1>API Lifecycle</h1>
+    <div class="map-container">
+        <img src="API Journey.PNG" usemap="#image-map" alt="API Journey">
+        <!-- Outlined areas -->
+        <div class="map-outline" style="top: 276px; left: 11px; width: 112px; height: 112px; border-radius: 50%;"></div>
+        <div class="map-outline" style="top: 394px; left: 79px; width: 124px; height: 124px; border-radius: 50%;"></div>
+        <div class="map-outline" style="top: 421px; left: 211px; width: 124px; height: 124px; border-radius: 50%;"></div>
+        <div class="map-outline" style="top: 348px; left: 330px; width: 102px; height: 102px; border-radius: 50%;"></div>
+    </div>
 
-    <map name="apimap">
-        <area alt="Section 1" title="Go to Section 1" href="https://example.com/section1" coords="214,460,273,525" shape="rect">
-        <area alt="Section 2" title="Go to Section 2" href="https://example.com/section2" coords="315,400,382,462" shape="rect">
-        <area alt="Section 3" title="Go to Section 3" href="https://example.com/section3" coords="97,433,163,500" shape="rect">
-        <area alt="Section 4" title="Go to Section 4" href="https://example.com/section4" coords="31,335,105,399" shape="rect">
+    <map name="image-map">
+        <area target="_self" alt="Test" title="Test" href="test.html" coords="67,332,56" shape="circle">
+        <area target="_self" alt="Develop" title="Develop" href="define.html" coords="135,450,62" shape="circle">
+        <area target="_self" alt="Design" title="Design" href="https://github.com/JosephARice/one-page/blob/main/define.html" coords="267,477,62" shape="circle">
+        <area target="_self" alt="Define" title="Define" href="define.html" coords="386,404,51" shape="circle">
     </map>
 </body>
 </html>
