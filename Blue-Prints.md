@@ -9,7 +9,6 @@
             position: absolute;
             border: 2px solid lightgrey; /* Light grey border */
             pointer-events: none;
-            /* Removed background-color property */
         }
         .map-container {
             position: relative;
@@ -21,7 +20,6 @@
     <h1>API Lifecycle</h1>
     <div class="map-container">
         <img src="API Journey.PNG" usemap="#image-map" alt="API Journey">
-        <!-- Outlined areas -->
         <div class="map-outline" style="top: 276px; left: 11px; width: 112px; height: 112px; border-radius: 50%;"></div>
         <div class="map-outline" style="top: 394px; left: 79px; width: 124px; height: 124px; border-radius: 50%;"></div>
         <div class="map-outline" style="top: 421px; left: 211px; width: 124px; height: 124px; border-radius: 50%;"></div>
