@@ -1,6 +1,6 @@
 <h1>API Lifecycle</h1>
 
-h2>API Types</h2>
+<h2>API Types</h2>
 [![Top 6 Most Popular API Architecture Styles](https://img.youtube.com/vi/4vLxWqE94l4/0.jpg)](https://www.youtube.com/watch?v=4vLxWqE94l4)
 
 <div style="position: relative; display: inline-block;">
