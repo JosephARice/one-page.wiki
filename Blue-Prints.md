@@ -6,12 +6,7 @@
     </a>
 </div>
 
-<map name="image-map">
-    <area target="_self" alt="Test" title="Test" href="test.html" coords="67,332,56" shape="circle">
-    <area target="_self" alt="Develop" title="Develop" href="define.html" coords="135,450,62" shape="circle">
-    <area target="_self" alt="Design" title="Design" href="https://github.com/JosephARice/one-page/blob/main/define.html" coords="267,477,62" shape="circle">
-    <area target="_self" alt="Define" title="Define" href="define.html" coords="386,404,51" shape="circle">
-</map>
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 
 <a href="https://www.example.com">
         <img src="https://via.placeholder.com/150" alt="Clickable Image">
