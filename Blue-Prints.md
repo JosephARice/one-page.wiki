@@ -4,6 +4,8 @@
         <br/> Links to each step: <br/>
     <a href="https://www.google.com">
         <img src="https://github.com/JosephARice/one-page/blob/main/Chunks.png" alt="Clickable Image" width="100">
+..
+<img src="https://github.com/JosephARice/one-page/blob/main/Chunks.png" alt="Clickable Image" width="100">
     </a>
 </div>
 
