@@ -1,6 +1,6 @@
 <h1>API Lifecycle</h1>
 <div style="position: relative; display: inline-block;">
-    <img src="API Journey.PNG" usemap="#image-map" alt="API Journey">
+    <img src="https://voyager.postman.com/infographics/producer-consumer-api-lifecycle-postman.png" usemap="#image-map" alt="API Journey">
 </div>
 
 <map name="image-map">
