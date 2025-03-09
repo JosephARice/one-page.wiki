@@ -1,8 +1,7 @@
 <h1>API Lifecycle</h1>
 
 h2>API Types</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4vLxWqE94l4" title="Top 6 Most Popular API Architecture Styles" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+[![Top 6 Most Popular API Architecture Styles](https://img.youtube.com/vi/4vLxWqE94l4/0.jpg)](https://www.youtube.com/watch?v=4vLxWqE94l4)
 
 <div style="position: relative; display: inline-block;">
     <img src="https://voyager.postman.com/infographics/producer-consumer-api-lifecycle-postman.png" usemap="#image-map" alt="API Journey">
