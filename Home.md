@@ -1,7 +1,5 @@
-Welcome to the one-page wiki!
 
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/MUQfKFzIOeU" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+
+
+
+![image](https://github.com/user-attachments/assets/bf993f5f-4c16-4746-bdf8-3d947de5dbe8)
